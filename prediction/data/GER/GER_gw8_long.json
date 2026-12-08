@@ -1,0 +1,110 @@
+{
+    "Augsburg-Freiburg": {
+        "Predicted Outcome": "Augsburg",
+        "Home Probability": 0.5075,
+        "Away Probability": 0.2491,
+        "Draw Probability": 0.1827,
+        "Most likely score": "2-1",
+        "Most likely score probability": 0.0743,
+        "Over 2.5": 0.7568,
+        "Under 2.5": 0.2432,
+        "Over 3.5": 0.5838,
+        "Under 3.5": 0.4162
+    },
+    "Bayern Munich-Dortmund": {
+        "Predicted Outcome": "Bayern Munich",
+        "Home Probability": 0.7444,
+        "Away Probability": 0.0663,
+        "Draw Probability": 0.1667,
+        "Most likely score": "2-0",
+        "Most likely score probability": 0.1696,
+        "Over 2.5": 0.4616,
+        "Under 2.5": 0.5384,
+        "Over 3.5": 0.2437,
+        "Under 3.5": 0.7563
+    },
+    "Ein Frankfurt-Hamburg": {
+        "Predicted Outcome": "Ein Frankfurt",
+        "Home Probability": 0.6644,
+        "Away Probability": 0.1261,
+        "Draw Probability": 0.1813,
+        "Most likely score": "2-0",
+        "Most likely score probability": 0.1137,
+        "Over 2.5": 0.5733,
+        "Under 2.5": 0.4267,
+        "Over 3.5": 0.3497,
+        "Under 3.5": 0.6503
+    },
+    "FC Schalke 04-RB Leipzig": {
+        "Predicted Outcome": "RB Leipzig",
+        "Home Probability": 0.186,
+        "Away Probability": 0.4376,
+        "Draw Probability": 0.3761,
+        "Most likely score": "0-0",
+        "Most likely score probability": 0.2571,
+        "Over 2.5": 0.1562,
+        "Under 2.5": 0.8438,
+        "Over 3.5": 0.0488,
+        "Under 3.5": 0.9512
+    },
+    "Leverkusen-Stuttgart": {
+        "Predicted Outcome": "Leverkusen",
+        "Home Probability": 0.7221,
+        "Away Probability": 0.0784,
+        "Draw Probability": 0.1299,
+        "Most likely score": "2-0",
+        "Most likely score probability": 0.1042,
+        "Over 2.5": 0.6385,
+        "Under 2.5": 0.3615,
+        "Over 3.5": 0.4283,
+        "Under 3.5": 0.5717
+    },
+    "M'gladbach-SC Paderborn 07": {
+        "Predicted Outcome": "M'gladbach",
+        "Home Probability": 0.4388,
+        "Away Probability": 0.2765,
+        "Draw Probability": 0.282,
+        "Most likely score": "1-0",
+        "Most likely score probability": 0.1357,
+        "Over 2.5": 0.3891,
+        "Under 2.5": 0.6109,
+        "Over 3.5": 0.1887,
+        "Under 3.5": 0.8113
+    },
+    "SV 07 Elversberg-Mainz": {
+        "Predicted Outcome": "SV 07 Elversberg",
+        "Home Probability": 0.5484,
+        "Away Probability": 0.1368,
+        "Draw Probability": 0.126,
+        "Most likely score": "3-1",
+        "Most likely score probability": 0.0603,
+        "Over 2.5": 0.729,
+        "Under 2.5": 0.271,
+        "Over 3.5": 0.621,
+        "Under 3.5": 0.379
+    },
+    "Union Berlin-FC Koln": {
+        "Predicted Outcome": "Union Berlin",
+        "Home Probability": 0.5253,
+        "Away Probability": 0.1852,
+        "Draw Probability": 0.2871,
+        "Most likely score": "1-0",
+        "Most likely score probability": 0.1829,
+        "Over 2.5": 0.3148,
+        "Under 2.5": 0.6852,
+        "Over 3.5": 0.1364,
+        "Under 3.5": 0.8636
+    },
+    "Werder Bremen-Hoffenheim": {
+        "Predicted Outcome": "Werder Bremen",
+        "Home Probability": 0.5011,
+        "Away Probability": 0.0566,
+        "Draw Probability": 0.07,
+        "Most likely score": "4-1",
+        "Most likely score probability": 0.0572,
+        "Over 2.5": 0.5857,
+        "Under 2.5": 0.4143,
+        "Over 3.5": 0.5181,
+        "Under 3.5": 0.4819
+    }
+}

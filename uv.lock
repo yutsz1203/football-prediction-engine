@@ -1750,7 +1750,7 @@ wheels = [
 
 [[package]]
 name = "soccerdata"
-version = "1.9.1"
+version = "2026.43.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "html5lib" },
@@ -1763,9 +1763,9 @@ dependencies = [
     { name = "urllib3" },
     { name = "wrapper-tls-requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d1/a2/a2f97263f6ad12494966fc50cea363be1654f0e03a6749fd3757071a0cba/soccerdata-1.9.1.tar.gz", hash = "sha256:5c903a9813b58bd6eab30e50fddc1400eb42426fa1accbbc1a0aad0141d679d6", size = 1809738, upload-time = "2026-07-24T12:21:53.639Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6f/59/a8bcbe1636b509ee25fdd0a212bd2b4d9d8c21c6f52d8bdf29dd903cc63c/soccerdata-2026.43.0.tar.gz", hash = "sha256:085bb7be0b44f2b4369a52b5829379858c3a7076e4edc734cb778351ba9d1875", size = 1812035, upload-time = "2026-10-19T15:05:18.625Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/86/a4/6c714aa3806eb5413dc35c20763ebcd274a871bd785df7bfb48d393f22cc/soccerdata-1.9.1-py3-none-any.whl", hash = "sha256:15c135e9995f27535cd26ba360edccdbf664051796675ba2cd5109e0cc63d2bc", size = 52631, upload-time = "2026-07-24T12:21:52.25Z" },
+    { url = "https://files.pythonhosted.org/packages/7f/a8/bafe95deb5fd1e7dd8d405244cafc341767a16e9be7b1249f2a3be569728/soccerdata-2026.43.0-py3-none-any.whl", hash = "sha256:13139629ad423d28e76ac83d054086b7e02d8299a4d743d2565a834a17bd3d37", size = 54168, upload-time = "2026-10-19T15:05:17.344Z" },
 ]
 
 [[package]]

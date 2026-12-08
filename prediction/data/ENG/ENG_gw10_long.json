@@ -1,0 +1,122 @@
+{
+    "Arsenal-Hull City": {
+        "Predicted Outcome": "Arsenal",
+        "Home Probability": 0.7018,
+        "Away Probability": 0.0749,
+        "Draw Probability": 0.2146,
+        "Most likely score": "1-0",
+        "Most likely score probability": 0.2097,
+        "Over 2.5": 0.3447,
+        "Under 2.5": 0.6553,
+        "Over 3.5": 0.1548,
+        "Under 3.5": 0.8452
+    },
+    "Brighton-Brentford": {
+        "Predicted Outcome": "Brighton",
+        "Home Probability": 0.6756,
+        "Away Probability": 0.1182,
+        "Draw Probability": 0.1746,
+        "Most likely score": "2-0",
+        "Most likely score probability": 0.1143,
+        "Over 2.5": 0.5808,
+        "Under 2.5": 0.4192,
+        "Over 3.5": 0.3578,
+        "Under 3.5": 0.6422
+    },
+    "Crystal Palace-Liverpool": {
+        "Predicted Outcome": "Liverpool",
+        "Home Probability": 0.0954,
+        "Away Probability": 0.703,
+        "Draw Probability": 0.1787,
+        "Most likely score": "0-2",
+        "Most likely score probability": 0.1428,
+        "Over 2.5": 0.5054,
+        "Under 2.5": 0.4946,
+        "Over 3.5": 0.283,
+        "Under 3.5": 0.717
+    },
+    "Everton-Coventry City": {
+        "Predicted Outcome": "Everton",
+        "Home Probability": 0.4662,
+        "Away Probability": 0.2437,
+        "Draw Probability": 0.2878,
+        "Most likely score": "1-0",
+        "Most likely score probability": 0.1535,
+        "Over 2.5": 0.3544,
+        "Under 2.5": 0.6456,
+        "Over 3.5": 0.1635,
+        "Under 3.5": 0.8365
+    },
+    "Fulham-Newcastle": {
+        "Predicted Outcome": "Fulham",
+        "Home Probability": 0.4669,
+        "Away Probability": 0.2449,
+        "Draw Probability": 0.2858,
+        "Most likely score": "1-0",
+        "Most likely score probability": 0.1513,
+        "Over 2.5": 0.3609,
+        "Under 2.5": 0.6391,
+        "Over 3.5": 0.1681,
+        "Under 3.5": 0.8319
+    },
+    "Ipswich Town-Bournemouth": {
+        "Predicted Outcome": "Bournemouth",
+        "Home Probability": 0.2292,
+        "Away Probability": 0.5205,
+        "Draw Probability": 0.1733,
+        "Most likely score": "1-2",
+        "Most likely score probability": 0.0698,
+        "Over 2.5": 0.7649,
+        "Under 2.5": 0.2351,
+        "Over 3.5": 0.6044,
+        "Under 3.5": 0.3956
+    },
+    "Leeds-Tottenham": {
+        "Predicted Outcome": "Draw",
+        "Home Probability": 0.3104,
+        "Away Probability": 0.2954,
+        "Draw Probability": 0.3941,
+        "Most likely score": "0-0",
+        "Most likely score probability": 0.2631,
+        "Over 2.5": 0.1509,
+        "Under 2.5": 0.8491,
+        "Over 3.5": 0.0465,
+        "Under 3.5": 0.9535
+    },
+    "Man United-Aston Villa": {
+        "Predicted Outcome": "Aston Villa",
+        "Home Probability": 0.2716,
+        "Away Probability": 0.4668,
+        "Draw Probability": 0.2558,
+        "Most likely score": "1-1",
+        "Most likely score probability": 0.1217,
+        "Over 2.5": 0.4798,
+        "Under 2.5": 0.5202,
+        "Over 3.5": 0.2617,
+        "Under 3.5": 0.7383
+    },
+    "Nott'm Forest-Man City": {
+        "Predicted Outcome": "Man City",
+        "Home Probability": 0.1227,
+        "Away Probability": 0.6273,
+        "Draw Probability": 0.2439,
+        "Most likely score": "0-1",
+        "Most likely score probability": 0.1883,
+        "Over 2.5": 0.3546,
+        "Under 2.5": 0.6454,
+        "Over 3.5": 0.1626,
+        "Under 3.5": 0.8374
+    },
+    "Sunderland-Chelsea": {
+        "Predicted Outcome": "Chelsea",
+        "Home Probability": 0.122,
+        "Away Probability": 0.6682,
+        "Draw Probability": 0.1601,
+        "Most likely score": "0-2",
+        "Most likely score probability": 0.0924,
+        "Over 2.5": 0.6476,
+        "Under 2.5": 0.3524,
+        "Over 3.5": 0.4352,
+        "Under 3.5": 0.5648
+    }
+}

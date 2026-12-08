@@ -739,7 +739,9 @@ def predict():
         fixtures_df.set_index("team", inplace=True)
 
         if league_code == "ENG":
-            pl_next, pl_next5 = [], []
+            with open("data/team_mapping.json", encoding="utf-8") as file:
+                team_ids = {name: int(i) for i, name in json.load(file).items()}
+            pl_next, pl_next5, pl_fixtures = [], [], []
             for team in teams[league_name]:
                 expected_gf, expected_ga = 0.0, 0.0
                 opponents = []
@@ -759,6 +761,16 @@ def predict():
 
                         expected_gf += team_mean
                         expected_ga += opponent_mean
+                        pl_fixtures.append(
+                            {
+                                "gameweek": pl_gw,
+                                "team_id": team_ids[team],
+                                "opponent_id": team_ids[opponent],
+                                "home": side == "H",
+                                "expected_gf": round(team_mean, 2),
+                                "expected_ga": round(opponent_mean, 2),
+                            }
+                        )
 
                 pl_next5.append(
                     {
@@ -823,6 +835,9 @@ def predict():
             pl_next5_df = pd.DataFrame(pl_next5)
             pl_next5_df.sort_values(by=["expected_gf"], ascending=False, inplace=True)
             pl_next5_df.to_csv(TEAMS_PROJECTION_DIR / "next5forecast.csv", index=False)
+            pd.DataFrame(pl_fixtures).to_csv(
+                TEAMS_PROJECTION_DIR / "fixture_forecast.csv", index=False
+            )
 
             pl_df = pd.DataFrame(pl_next)
             pl_df.sort_values(by=["expected_gf"], ascending=False, inplace=True)

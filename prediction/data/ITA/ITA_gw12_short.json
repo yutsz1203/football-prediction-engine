@@ -1,0 +1,52 @@
+{
+    "Atalanta-Inter": {
+        "Outcome": "Inter (0.6592)",
+        "2.5": "Over (0.6966)",
+        "3.5": "Over (0.5064)"
+    },
+    "Bologna-Udinese": {
+        "Outcome": "Bologna (0.6916)",
+        "2.5": "Over (0.6038)",
+        "3.5": "Under (0.6167)"
+    },
+    "Como-Cagliari": {
+        "Outcome": "Como (0.5921)",
+        "2.5": "Under (0.7235)",
+        "3.5": "Under (0.8881)"
+    },
+    "Juventus-Venezia": {
+        "Outcome": "Juventus (0.586)",
+        "2.5": "Under (0.6950)",
+        "3.5": "Under (0.8703)"
+    },
+    "Lazio-Lecce": {
+        "Outcome": "Lazio (0.7427)",
+        "2.5": "Over (0.6465)",
+        "3.5": "Under (0.5474)"
+    },
+    "Milan-Frosinone": {
+        "Outcome": "Milan (0.4711)",
+        "2.5": "Over (0.7354)",
+        "3.5": "Over (0.5449)"
+    },
+    "Monza-Fiorentina": {
+        "Outcome": "Fiorentina (0.4431)",
+        "2.5": "Over (0.7778)",
+        "3.5": "Over (0.6179)"
+    },
+    "Napoli-Torino": {
+        "Outcome": "Napoli (0.5887)",
+        "2.5": "Over (0.5035)",
+        "3.5": "Under (0.7178)"
+    },
+    "Parma-Roma": {
+        "Outcome": "Roma (0.7363)",
+        "2.5": "Over (0.5806)",
+        "3.5": "Under (0.6415)"
+    },
+    "Sassuolo-Genoa": {
+        "Outcome": "Genoa (0.4677)",
+        "2.5": "Over (0.5558)",
+        "3.5": "Under (0.6682)"
+    }
+}

@@ -1,0 +1,122 @@
+{
+    "Ath Madrid-Barcelona": {
+        "Predicted Outcome": "Ath Madrid",
+        "Home Probability": 0.4537,
+        "Away Probability": 0.3033,
+        "Draw Probability": 0.2292,
+        "Most likely score": "1-1",
+        "Most likely score probability": 0.1021,
+        "Over 2.5": 0.611,
+        "Under 2.5": 0.389,
+        "Over 3.5": 0.3887,
+        "Under 3.5": 0.6113
+    },
+    "Celta-Levante": {
+        "Predicted Outcome": "Levante",
+        "Home Probability": 0.3358,
+        "Away Probability": 0.3505,
+        "Draw Probability": 0.3126,
+        "Most likely score": "0-0",
+        "Most likely score probability": 0.1413,
+        "Over 2.5": 0.3105,
+        "Under 2.5": 0.6895,
+        "Over 3.5": 0.1341,
+        "Under 3.5": 0.8659
+    },
+    "Elche-Betis": {
+        "Predicted Outcome": "Elche",
+        "Home Probability": 0.4079,
+        "Away Probability": 0.3325,
+        "Draw Probability": 0.2534,
+        "Most likely score": "1-1",
+        "Most likely score probability": 0.1198,
+        "Over 2.5": 0.517,
+        "Under 2.5": 0.483,
+        "Over 3.5": 0.295,
+        "Under 3.5": 0.705
+    },
+    "Espanol-Deportivo de A Coru\u00f1a": {
+        "Predicted Outcome": "Espanol",
+        "Home Probability": 0.3936,
+        "Away Probability": 0.2915,
+        "Draw Probability": 0.3138,
+        "Most likely score": "1-0",
+        "Most likely score probability": 0.1547,
+        "Over 2.5": 0.3014,
+        "Under 2.5": 0.6986,
+        "Over 3.5": 0.1282,
+        "Under 3.5": 0.8718
+    },
+    "M\u00e1laga CF-Real Racing Club": {
+        "Predicted Outcome": "M\u00e1laga CF",
+        "Home Probability": 0.4271,
+        "Away Probability": 0.3312,
+        "Draw Probability": 0.2258,
+        "Most likely score": "1-1",
+        "Most likely score probability": 0.097,
+        "Over 2.5": 0.639,
+        "Under 2.5": 0.361,
+        "Over 3.5": 0.4197,
+        "Under 3.5": 0.5803
+    },
+    "Osasuna-Ath Bilbao": {
+        "Predicted Outcome": "Ath Bilbao",
+        "Home Probability": 0.1311,
+        "Away Probability": 0.6402,
+        "Draw Probability": 0.2172,
+        "Most likely score": "0-1",
+        "Most likely score probability": 0.1479,
+        "Over 2.5": 0.4502,
+        "Under 2.5": 0.5498,
+        "Over 3.5": 0.2355,
+        "Under 3.5": 0.7645
+    },
+    "Sevilla-Alaves": {
+        "Predicted Outcome": "Sevilla",
+        "Home Probability": 0.5571,
+        "Away Probability": 0.2144,
+        "Draw Probability": 0.2008,
+        "Most likely score": "2-1",
+        "Most likely score probability": 0.095,
+        "Over 2.5": 0.6525,
+        "Under 2.5": 0.3475,
+        "Over 3.5": 0.4369,
+        "Under 3.5": 0.5631
+    },
+    "Sociedad-Vallecano": {
+        "Predicted Outcome": "Sociedad",
+        "Home Probability": 0.5682,
+        "Away Probability": 0.1554,
+        "Draw Probability": 0.1409,
+        "Most likely score": "3-1",
+        "Most likely score probability": 0.0673,
+        "Over 2.5": 0.749,
+        "Under 2.5": 0.251,
+        "Over 3.5": 0.615,
+        "Under 3.5": 0.385
+    },
+    "Valencia-Real Madrid": {
+        "Predicted Outcome": "Real Madrid",
+        "Home Probability": 0.0723,
+        "Away Probability": 0.7179,
+        "Draw Probability": 0.1977,
+        "Most likely score": "0-1",
+        "Most likely score probability": 0.1929,
+        "Over 2.5": 0.3833,
+        "Under 2.5": 0.6167,
+        "Over 3.5": 0.182,
+        "Under 3.5": 0.818
+    },
+    "Villarreal-Getafe": {
+        "Predicted Outcome": "Villarreal",
+        "Home Probability": 0.5769,
+        "Away Probability": 0.1492,
+        "Draw Probability": 0.2704,
+        "Most likely score": "1-0",
+        "Most likely score probability": 0.1924,
+        "Over 2.5": 0.3213,
+        "Under 2.5": 0.6787,
+        "Over 3.5": 0.1403,
+        "Under 3.5": 0.8597
+    }
+}

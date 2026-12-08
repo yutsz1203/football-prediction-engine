@@ -1,0 +1,110 @@
+{
+    "Angers-Strasbourg": {
+        "Predicted Outcome": "Strasbourg",
+        "Home Probability": 0.1749,
+        "Away Probability": 0.6012,
+        "Draw Probability": 0.1772,
+        "Most likely score": "1-2",
+        "Most likely score probability": 0.0905,
+        "Over 2.5": 0.6883,
+        "Under 2.5": 0.3117,
+        "Over 3.5": 0.4848,
+        "Under 3.5": 0.5152
+    },
+    "Auxerre-Toulouse": {
+        "Predicted Outcome": "Toulouse",
+        "Home Probability": 0.2232,
+        "Away Probability": 0.5275,
+        "Draw Probability": 0.2408,
+        "Most likely score": "1-1",
+        "Most likely score probability": 0.1145,
+        "Over 2.5": 0.4977,
+        "Under 2.5": 0.5023,
+        "Over 3.5": 0.2772,
+        "Under 3.5": 0.7228
+    },
+    "Brest-Troyes": {
+        "Predicted Outcome": "Brest",
+        "Home Probability": 0.7074,
+        "Away Probability": 0.0953,
+        "Draw Probability": 0.16,
+        "Most likely score": "2-0",
+        "Most likely score probability": 0.1234,
+        "Over 2.5": 0.5765,
+        "Under 2.5": 0.4235,
+        "Over 3.5": 0.3534,
+        "Under 3.5": 0.6466
+    },
+    "Le Havre-Le Mans": {
+        "Predicted Outcome": "Le Mans",
+        "Home Probability": 0.1804,
+        "Away Probability": 0.5953,
+        "Draw Probability": 0.2012,
+        "Most likely score": "1-2",
+        "Most likely score probability": 0.0988,
+        "Over 2.5": 0.6002,
+        "Under 2.5": 0.3998,
+        "Over 3.5": 0.3779,
+        "Under 3.5": 0.6221
+    },
+    "Lorient-Lille": {
+        "Predicted Outcome": "Draw",
+        "Home Probability": 0.3034,
+        "Away Probability": 0.2377,
+        "Draw Probability": 0.4589,
+        "Most likely score": "0-0",
+        "Most likely score probability": 0.3594,
+        "Over 2.5": 0.0846,
+        "Under 2.5": 0.9154,
+        "Over 3.5": 0.0204,
+        "Under 3.5": 0.9796
+    },
+    "Lyon-Marseille": {
+        "Predicted Outcome": "Marseille",
+        "Home Probability": 0.3409,
+        "Away Probability": 0.3846,
+        "Draw Probability": 0.2709,
+        "Most likely score": "1-1",
+        "Most likely score probability": 0.1286,
+        "Over 2.5": 0.4477,
+        "Under 2.5": 0.5523,
+        "Over 3.5": 0.2348,
+        "Under 3.5": 0.7652
+    },
+    "Nice-Lens": {
+        "Predicted Outcome": "Nice",
+        "Home Probability": 0.5579,
+        "Away Probability": 0.2137,
+        "Draw Probability": 0.2005,
+        "Most likely score": "2-1",
+        "Most likely score probability": 0.095,
+        "Over 2.5": 0.6528,
+        "Under 2.5": 0.3472,
+        "Over 3.5": 0.4373,
+        "Under 3.5": 0.5627
+    },
+    "Paris SG-Paris FC": {
+        "Predicted Outcome": "Paris SG",
+        "Home Probability": 0.5541,
+        "Away Probability": 0.1769,
+        "Draw Probability": 0.2648,
+        "Most likely score": "1-0",
+        "Most likely score probability": 0.1675,
+        "Over 2.5": 0.3665,
+        "Under 2.5": 0.6335,
+        "Over 3.5": 0.1716,
+        "Under 3.5": 0.8284
+    },
+    "Rennes-Monaco": {
+        "Predicted Outcome": "Rennes",
+        "Home Probability": 0.4106,
+        "Away Probability": 0.3388,
+        "Draw Probability": 0.1902,
+        "Most likely score": "2-2",
+        "Most likely score probability": 0.0699,
+        "Over 2.5": 0.7779,
+        "Under 2.5": 0.2221,
+        "Over 3.5": 0.6154,
+        "Under 3.5": 0.3846
+    }
+}

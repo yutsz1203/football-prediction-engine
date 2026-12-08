@@ -1,5 +1,6 @@
 import ast
 import json
+import re
 from datetime import date
 from functools import cache
 
@@ -17,6 +18,25 @@ from const import (
     season,
     team_name_map,
 )
+
+
+class MatchHistory(sd.MatchHistory):
+    """sd.MatchHistory with a plain requests session.
+
+    football-data.co.uk answers soccerdata's default tls_requests client with
+    503 / redirect loops, but serves plain requests fine. Overriding
+    _init_session (not just _session) keeps the fix through soccerdata's retries.
+    """
+
+    def _init_session(self, headers=None) -> requests.Session:
+        session = requests.Session()
+        if headers:
+            session.headers.update(headers)
+        proxy = self.proxy()
+        if proxy:
+            session.proxies = {"http": proxy, "https": proxy}
+        return session
+
 
 """
 Documentation: https://fbrapi.com/documentation
@@ -79,7 +99,7 @@ def get_teams():
     teams = {}
     for league in leagues:
         league_name = league.split("-")[1]
-        mh = sd.MatchHistory(leagues=league, seasons=season)
+        mh = MatchHistory(leagues=league, seasons=season)
         hist = mh.read_games()
         team_list = sorted(hist["home_team"].unique())
         teams[league_name] = team_list
@@ -108,15 +128,25 @@ def check_team_names(df: pd.DataFrame, source: str):
 
 
 def read_fotmob_schedule(league: str) -> pd.DataFrame:
-    """Season fixtures of a league with kick-off time (UTC) and round number from FotMob."""
+    """Season fixtures of a league with kick-off time (UTC) and round number from FotMob.
+
+    FotMob's /api/data/leagues now returns 401 without a signed x-mas header, so we
+    read the same data from the league page's embedded Next.js __NEXT_DATA__ JSON.
+    """
     response = requests.get(
-        "https://www.fotmob.com/api/data/leagues",
-        params={"id": fotmob_league_ids[league], "season": f"{season}/{season + 1}"},
+        f"https://www.fotmob.com/leagues/{fotmob_league_ids[league]}/fixtures",
+        params={"season": f"{season}/{season + 1}"},
         headers={"User-Agent": "Mozilla/5.0"},
         timeout=30,
     )
     response.raise_for_status()
-    matches = response.json()["fixtures"]["allMatches"]
+    next_data = re.search(
+        r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', response.text, re.S
+    )
+    if next_data is None:
+        raise RuntimeError(f"No __NEXT_DATA__ in FotMob page for {league}")
+    page_props = json.loads(next_data.group(1))["props"]["pageProps"]
+    matches = page_props["fixtures"]["allMatches"]
 
     schedule_df = pd.DataFrame(
         {
@@ -167,7 +197,7 @@ def _load_schedule() -> pd.DataFrame:
     )
     schedule_df["season"] = f"{season % 100:02d}{(season + 1) % 100:02d}"
 
-    mh = sd.MatchHistory(leagues=leagues, seasons=season).read_games()
+    mh = MatchHistory(leagues=leagues, seasons=season).read_games()
     results_df = (
         mh.reset_index()[["league", "home_team", "away_team", "FTHG", "FTAG"]]
         .rename(columns={"FTHG": "home_score", "FTAG": "away_score"})

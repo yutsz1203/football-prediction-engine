@@ -1,0 +1,52 @@
+{
+    "Ath Madrid-Valencia": {
+        "Outcome": "Ath Madrid (0.6498)",
+        "2.5": "Over (0.5252)",
+        "3.5": "Under (0.6980)"
+    },
+    "Betis-Real Racing Club": {
+        "Outcome": "Betis (0.594)",
+        "2.5": "Over (0.7425)",
+        "3.5": "Over (0.5922)"
+    },
+    "Deportivo de A Coru\u00f1a-Ath Bilbao": {
+        "Outcome": "Ath Bilbao (0.4579)",
+        "2.5": "Under (0.5621)",
+        "3.5": "Under (0.7734)"
+    },
+    "Elche-Sevilla": {
+        "Outcome": "Sevilla (0.5462)",
+        "2.5": "Over (0.5937)",
+        "3.5": "Under (0.6295)"
+    },
+    "Espanol-Celta": {
+        "Outcome": "Draw (0.3881)",
+        "2.5": "Under (0.8476)",
+        "3.5": "Under (0.9528)"
+    },
+    "Levante-Alaves": {
+        "Outcome": "Alaves (0.5152)",
+        "2.5": "Over (0.5342)",
+        "3.5": "Under (0.6890)"
+    },
+    "M\u00e1laga CF-Barcelona": {
+        "Outcome": "Barcelona (0.3593)",
+        "2.5": "Under (0.6481)",
+        "3.5": "Under (0.6938)"
+    },
+    "Real Madrid-Osasuna": {
+        "Outcome": "Real Madrid (0.7732)",
+        "2.5": "Over (0.5513)",
+        "3.5": "Under (0.6723)"
+    },
+    "Sociedad-Getafe": {
+        "Outcome": "Sociedad (0.6322)",
+        "2.5": "Under (0.5216)",
+        "3.5": "Under (0.7405)"
+    },
+    "Villarreal-Vallecano": {
+        "Outcome": "Villarreal (0.5422)",
+        "2.5": "Under (0.5430)",
+        "3.5": "Under (0.7580)"
+    }
+}

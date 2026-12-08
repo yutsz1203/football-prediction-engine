@@ -1,0 +1,52 @@
+{
+    "Aston Villa-Fulham": {
+        "Outcome": "Aston Villa (0.5276)",
+        "2.5": "Under (0.6921)",
+        "3.5": "Under (0.8681)"
+    },
+    "Bournemouth-Leeds": {
+        "Outcome": "Bournemouth (0.3357)",
+        "2.5": "Under (0.7423)",
+        "3.5": "Under (0.8985)"
+    },
+    "Brentford-Nott'm Forest": {
+        "Outcome": "Brentford (0.7172)",
+        "2.5": "Over (0.5088)",
+        "3.5": "Under (0.7139)"
+    },
+    "Chelsea-Man United": {
+        "Outcome": "Chelsea (0.6228)",
+        "2.5": "Over (0.7005)",
+        "3.5": "Over (0.5694)"
+    },
+    "Coventry City-Sunderland": {
+        "Outcome": "Coventry City (0.3764)",
+        "2.5": "Under (0.6826)",
+        "3.5": "Under (0.8614)"
+    },
+    "Hull City-Ipswich Town": {
+        "Outcome": "Hull City (0.5541)",
+        "2.5": "Over (0.5452)",
+        "3.5": "Under (0.6786)"
+    },
+    "Liverpool-Arsenal": {
+        "Outcome": "Arsenal (0.3854)",
+        "2.5": "Under (0.7907)",
+        "3.5": "Under (0.9253)"
+    },
+    "Man City-Brighton": {
+        "Outcome": "Brighton (0.5594)",
+        "2.5": "Over (0.7192)",
+        "3.5": "Over (0.5263)"
+    },
+    "Newcastle-Everton": {
+        "Outcome": "Newcastle (0.4134)",
+        "2.5": "Under (0.5534)",
+        "3.5": "Under (0.7662)"
+    },
+    "Tottenham-Crystal Palace": {
+        "Outcome": "Tottenham (0.6367)",
+        "2.5": "Under (0.5305)",
+        "3.5": "Under (0.7482)"
+    }
+}

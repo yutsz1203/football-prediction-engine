@@ -1,21 +1,21 @@
 team,opponents,expected_gf,expected_ga
-Brighton,Crystal Palace,6.01,0.61
-Man City,Ipswich Town,4.75,0.88
-Aston Villa,Newcastle,3.27,2.53
-Newcastle,Aston Villa,2.53,3.27
-Chelsea,Everton,2.41,1.59
-Arsenal,Nott'm Forest,2.26,0.43
-Brentford,Liverpool,1.83,0.53
-Everton,Chelsea,1.59,2.41
-Leeds,Man United,1.51,0.58
-Sunderland,Bournemouth,1.23,1.11
-Bournemouth,Sunderland,1.11,1.23
-Hull City,Fulham,1.0,0.55
-Ipswich Town,Man City,0.88,4.75
-Coventry City,Tottenham,0.81,0.44
-Crystal Palace,Brighton,0.61,6.01
-Man United,Leeds,0.58,1.51
-Fulham,Hull City,0.55,1.0
-Liverpool,Brentford,0.53,1.83
-Tottenham,Coventry City,0.44,0.81
-Nott'm Forest,Arsenal,0.43,2.26
+Man City,Chelsea,2.81,1.45
+Crystal Palace,Man United,2.61,1.93
+Aston Villa,Coventry City,2.08,1.81
+Man United,Crystal Palace,1.93,2.61
+Brighton,Everton,1.83,0.41
+Coventry City,Aston Villa,1.81,2.08
+Arsenal,Bournemouth,1.61,0.8
+Brentford,Fulham,1.6,0.77
+Newcastle,Ipswich Town,1.46,1.42
+Chelsea,Man City,1.45,2.81
+Ipswich Town,Newcastle,1.42,1.46
+Liverpool,Leeds,1.04,0.88
+Hull City,Tottenham,0.97,0.69
+Leeds,Liverpool,0.88,1.04
+Nott'm Forest,Sunderland,0.84,0.68
+Bournemouth,Arsenal,0.8,1.61
+Fulham,Brentford,0.77,1.6
+Tottenham,Hull City,0.69,0.97
+Sunderland,Nott'm Forest,0.68,0.84
+Everton,Brighton,0.41,1.83
