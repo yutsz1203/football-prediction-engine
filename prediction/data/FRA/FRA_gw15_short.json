@@ -1,0 +1,47 @@
+{
+    "Brest-Marseille": {
+        "Outcome": "Marseille (0.3808)",
+        "2.5": "Over (0.5432)",
+        "3.5": "Under (0.6803)"
+    },
+    "Le Mans-Lyon": {
+        "Outcome": "Lyon (0.4053)",
+        "2.5": "Under (0.5917)",
+        "3.5": "Under (0.7967)"
+    },
+    "Lens-Paris SG": {
+        "Outcome": "Paris SG (0.6602)",
+        "2.5": "Over (0.6116)",
+        "3.5": "Under (0.6086)"
+    },
+    "Lille-Strasbourg": {
+        "Outcome": "Lille (0.4665)",
+        "2.5": "Under (0.6321)",
+        "3.5": "Under (0.8269)"
+    },
+    "Lorient-Auxerre": {
+        "Outcome": "Lorient (0.6169)",
+        "2.5": "Under (0.7102)",
+        "3.5": "Under (0.8801)"
+    },
+    "Monaco-Nice": {
+        "Outcome": "Nice (0.3829)",
+        "2.5": "Over (0.5754)",
+        "3.5": "Under (0.6486)"
+    },
+    "Paris FC-Le Havre": {
+        "Outcome": "Paris FC (0.7044)",
+        "2.5": "Under (0.5070)",
+        "3.5": "Under (0.7282)"
+    },
+    "Toulouse-Angers": {
+        "Outcome": "Toulouse (0.7075)",
+        "2.5": "Over (0.5582)",
+        "3.5": "Under (0.6657)"
+    },
+    "Troyes-Rennes": {
+        "Outcome": "Rennes (0.4848)",
+        "2.5": "Over (0.7684)",
+        "3.5": "Over (0.6035)"
+    }
+}

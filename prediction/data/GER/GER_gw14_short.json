@@ -1,0 +1,47 @@
+{
+    "Augsburg-SC Paderborn 07": {
+        "Outcome": "Augsburg (0.6311)",
+        "2.5": "Over (0.7214)",
+        "3.5": "Over (0.5470)"
+    },
+    "Bayern Munich-Werder Bremen": {
+        "Outcome": "Bayern Munich (0.6814)",
+        "2.5": "Over (0.6380)",
+        "3.5": "Under (0.5762)"
+    },
+    "FC Schalke 04-M'gladbach": {
+        "Outcome": "M'gladbach (0.3813)",
+        "2.5": "Under (0.5368)",
+        "3.5": "Under (0.7523)"
+    },
+    "Freiburg-Stuttgart": {
+        "Outcome": "Freiburg (0.7063)",
+        "2.5": "Over (0.5879)",
+        "3.5": "Under (0.6341)"
+    },
+    "Leverkusen-Ein Frankfurt": {
+        "Outcome": "Leverkusen (0.6835)",
+        "2.5": "Over (0.6857)",
+        "3.5": "Under (0.5052)"
+    },
+    "Mainz-FC Koln": {
+        "Outcome": "FC Koln (0.407)",
+        "2.5": "Over (0.5728)",
+        "3.5": "Under (0.6512)"
+    },
+    "RB Leipzig-Dortmund": {
+        "Outcome": "RB Leipzig (0.415)",
+        "2.5": "Over (0.6270)",
+        "3.5": "Under (0.5938)"
+    },
+    "SV 07 Elversberg-Hamburg": {
+        "Outcome": "SV 07 Elversberg (0.684)",
+        "2.5": "Over (0.6908)",
+        "3.5": "Over (0.5199)"
+    },
+    "Union Berlin-Hoffenheim": {
+        "Outcome": "Hoffenheim (0.5202)",
+        "2.5": "Under (0.5260)",
+        "3.5": "Under (0.7435)"
+    }
+}

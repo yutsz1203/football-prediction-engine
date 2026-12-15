@@ -1,21 +1,21 @@
 team,opponents,expected_gf,expected_ga
-Brentford,"['Fulham-A', 'Newcastle-H', 'Ipswich Town-A', 'Coventry City-A', 'Crystal Palace-H']",13.45,3.98
-Arsenal,"['Bournemouth-H', 'Man United-H', 'Crystal Palace-A', 'Fulham-A', 'Ipswich Town-H']",11.67,3.8
-Chelsea,"['Man City-A', 'Aston Villa-H', 'Coventry City-A', 'Ipswich Town-A', 'Newcastle-H']",11.53,9.44
-Brighton,"['Everton-H', 'Ipswich Town-H', 'Fulham-A', 'Tottenham-A', 'Man United-H']",9.19,2.43
-Man City,"['Chelsea-H', 'Hull City-H', 'Newcastle-A', 'Everton-A', 'Tottenham-H']",9.14,5.54
-Bournemouth,"['Arsenal-A', 'Coventry City-H', 'Tottenham-A', 'Crystal Palace-A', 'Aston Villa-H']",8.96,5.98
-Aston Villa,"['Coventry City-A', 'Chelsea-A', 'Leeds-H', 'Liverpool-H', 'Bournemouth-A']",7.41,10.08
-Liverpool,"['Leeds-H', 'Tottenham-H', 'Hull City-A', 'Aston Villa-A', 'Coventry City-H']",7.25,5.09
-Crystal Palace,"['Man United-H', 'Sunderland-A', 'Arsenal-H', 'Bournemouth-H', 'Brentford-A']",6.88,12.64
-Coventry City,"['Aston Villa-H', 'Bournemouth-A', 'Chelsea-H', 'Brentford-H', 'Liverpool-A']",6.19,12.69
-Leeds,"['Liverpool-A', 'Fulham-H', 'Aston Villa-A', 'Hull City-A', 'Everton-H']",6.02,4.29
-Newcastle,"['Ipswich Town-A', 'Brentford-A', 'Man City-H', ""Nott'm Forest-H"", 'Chelsea-A']",5.61,8.67
-Nott'm Forest,"['Sunderland-A', 'Everton-H', 'Man United-A', 'Newcastle-A', 'Fulham-H']",5.57,4.43
-Man United,"['Crystal Palace-A', 'Arsenal-A', ""Nott'm Forest-H"", 'Sunderland-H', 'Brighton-A']",5.52,11.04
-Hull City,"['Tottenham-H', 'Man City-A', 'Liverpool-H', 'Leeds-H', 'Sunderland-A']",5.41,4.54
-Ipswich Town,"['Newcastle-H', 'Brighton-A', 'Brentford-H', 'Chelsea-H', 'Arsenal-A']",5.21,11.87
-Sunderland,"[""Nott'm Forest-H"", 'Crystal Palace-H', 'Everton-A', 'Man United-A', 'Hull City-H']",4.45,5.55
-Everton,"['Brighton-A', ""Nott'm Forest-A"", 'Sunderland-H', 'Man City-H', 'Leeds-A']",3.92,7.03
-Tottenham,"['Hull City-A', 'Liverpool-A', 'Bournemouth-H', 'Brighton-H', 'Man City-A']",3.89,4.95
-Fulham,"['Brentford-H', 'Leeds-A', 'Brighton-H', 'Arsenal-H', ""Nott'm Forest-A""]",3.35,6.57
+Chelsea,"['Aston Villa-H', 'Coventry City-A', 'Ipswich Town-A', 'Newcastle-H', 'Crystal Palace-A']",14.52,8.72
+Brentford,"['Newcastle-H', 'Ipswich Town-A', 'Coventry City-A', 'Crystal Palace-H', 'Arsenal-A']",13.48,3.91
+Arsenal,"['Man United-H', 'Crystal Palace-A', 'Fulham-A', 'Ipswich Town-H', 'Brentford-H']",12.77,3.87
+Brighton,"['Ipswich Town-H', 'Fulham-A', 'Tottenham-A', 'Man United-H', 'Bournemouth-H']",9.33,2.61
+Bournemouth,"['Coventry City-H', 'Tottenham-A', 'Crystal Palace-A', 'Aston Villa-H', 'Brighton-A']",9.13,6.93
+Aston Villa,"['Chelsea-A', 'Leeds-H', 'Liverpool-H', 'Bournemouth-A', 'Everton-A']",8.18,8.81
+Liverpool,"['Tottenham-H', 'Hull City-A', 'Aston Villa-A', 'Coventry City-H', 'Sunderland-A']",7.24,4.59
+Man City,"['Hull City-H', 'Newcastle-A', 'Everton-A', 'Tottenham-H', 'Leeds-A']",7.13,5.96
+Newcastle,"['Brentford-A', 'Man City-H', ""Nott'm Forest-H"", 'Chelsea-A', 'Man United-A']",6.58,7.86
+Crystal Palace,"['Sunderland-A', 'Arsenal-H', 'Bournemouth-H', 'Brentford-A', 'Chelsea-H']",6.29,14.1
+Nott'm Forest,"['Everton-H', 'Man United-A', 'Newcastle-A', 'Fulham-H', 'Hull City-H']",5.81,5.25
+Hull City,"['Man City-A', 'Liverpool-H', 'Leeds-H', 'Sunderland-A', ""Nott'm Forest-A""]",5.81,4.25
+Leeds,"['Fulham-H', 'Aston Villa-A', 'Hull City-A', 'Everton-H', 'Man City-H']",5.61,4.03
+Ipswich Town,"['Brighton-A', 'Brentford-H', 'Chelsea-H', 'Arsenal-A', 'Coventry City-H']",5.37,13.62
+Everton,"[""Nott'm Forest-A"", 'Sunderland-H', 'Man City-H', 'Leeds-A', 'Aston Villa-H']",5.37,6.99
+Coventry City,"['Bournemouth-A', 'Chelsea-H', 'Brentford-H', 'Liverpool-A', 'Ipswich Town-A']",5.33,15.08
+Sunderland,"['Crystal Palace-H', 'Everton-A', 'Man United-A', 'Hull City-H', 'Liverpool-H']",4.93,6.23
+Man United,"['Arsenal-A', ""Nott'm Forest-H"", 'Sunderland-H', 'Brighton-A', 'Newcastle-H']",4.6,10.69
+Tottenham,"['Liverpool-A', 'Bournemouth-H', 'Brighton-H', 'Man City-A', 'Fulham-A']",4.11,5.06
+Fulham,"['Leeds-A', 'Brighton-H', 'Arsenal-H', ""Nott'm Forest-A"", 'Tottenham-H']",3.1,6.13

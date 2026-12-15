@@ -1,0 +1,122 @@
+{
+    "Atalanta-Napoli": {
+        "Predicted Outcome": "Atalanta",
+        "Home Probability": 0.4142,
+        "Away Probability": 0.3184,
+        "Draw Probability": 0.2628,
+        "Most likely score": "1-1",
+        "Most likely score probability": 0.125,
+        "Over 2.5": 0.4744,
+        "Under 2.5": 0.5256,
+        "Over 3.5": 0.2572,
+        "Under 3.5": 0.7428
+    },
+    "Fiorentina-Bologna": {
+        "Predicted Outcome": "Bologna",
+        "Home Probability": 0.2543,
+        "Away Probability": 0.4896,
+        "Draw Probability": 0.2493,
+        "Most likely score": "1-1",
+        "Most likely score probability": 0.1185,
+        "Over 2.5": 0.4932,
+        "Under 2.5": 0.5068,
+        "Over 3.5": 0.2734,
+        "Under 3.5": 0.7266
+    },
+    "Frosinone-Lazio": {
+        "Predicted Outcome": "Lazio",
+        "Home Probability": 0.2203,
+        "Away Probability": 0.5275,
+        "Draw Probability": 0.1701,
+        "Most likely score": "1-2",
+        "Most likely score probability": 0.0689,
+        "Over 2.5": 0.7648,
+        "Under 2.5": 0.2352,
+        "Over 3.5": 0.607,
+        "Under 3.5": 0.393
+    },
+    "Genoa-Udinese": {
+        "Predicted Outcome": "Genoa",
+        "Home Probability": 0.5451,
+        "Away Probability": 0.2012,
+        "Draw Probability": 0.2468,
+        "Most likely score": "1-0",
+        "Most likely score probability": 0.1328,
+        "Over 2.5": 0.4513,
+        "Under 2.5": 0.5487,
+        "Over 3.5": 0.2372,
+        "Under 3.5": 0.7628
+    },
+    "Lecce-Inter": {
+        "Predicted Outcome": "Inter",
+        "Home Probability": 0.1126,
+        "Away Probability": 0.6669,
+        "Draw Probability": 0.1416,
+        "Most likely score": "1-2",
+        "Most likely score probability": 0.0835,
+        "Over 2.5": 0.6908,
+        "Under 2.5": 0.3092,
+        "Over 3.5": 0.4981,
+        "Under 3.5": 0.5019
+    },
+    "Milan-Como": {
+        "Predicted Outcome": "Milan",
+        "Home Probability": 0.4245,
+        "Away Probability": 0.2877,
+        "Draw Probability": 0.2854,
+        "Most likely score": "1-0",
+        "Most likely score probability": 0.1349,
+        "Over 2.5": 0.3826,
+        "Under 2.5": 0.6174,
+        "Over 3.5": 0.184,
+        "Under 3.5": 0.816
+    },
+    "Roma-Juventus": {
+        "Predicted Outcome": "Roma",
+        "Home Probability": 0.6842,
+        "Away Probability": 0.1037,
+        "Draw Probability": 0.1414,
+        "Most likely score": "2-1",
+        "Most likely score probability": 0.0863,
+        "Over 2.5": 0.6703,
+        "Under 2.5": 0.3297,
+        "Over 3.5": 0.4685,
+        "Under 3.5": 0.5315
+    },
+    "Sassuolo-Parma": {
+        "Predicted Outcome": "Sassuolo",
+        "Home Probability": 0.4347,
+        "Away Probability": 0.2671,
+        "Draw Probability": 0.2964,
+        "Most likely score": "1-0",
+        "Most likely score probability": 0.1511,
+        "Over 2.5": 0.3412,
+        "Under 2.5": 0.6588,
+        "Over 3.5": 0.1544,
+        "Under 3.5": 0.8456
+    },
+    "Torino-Cagliari": {
+        "Predicted Outcome": "Torino",
+        "Home Probability": 0.5969,
+        "Away Probability": 0.145,
+        "Draw Probability": 0.2528,
+        "Most likely score": "1-0",
+        "Most likely score probability": 0.1783,
+        "Over 2.5": 0.3622,
+        "Under 2.5": 0.6378,
+        "Over 3.5": 0.1683,
+        "Under 3.5": 0.8317
+    },
+    "Venezia-Monza": {
+        "Predicted Outcome": "Monza",
+        "Home Probability": 0.1934,
+        "Away Probability": 0.5457,
+        "Draw Probability": 0.2555,
+        "Most likely score": "0-1",
+        "Most likely score probability": 0.1473,
+        "Over 2.5": 0.4129,
+        "Under 2.5": 0.5871,
+        "Over 3.5": 0.2064,
+        "Under 3.5": 0.7936
+    }
+}

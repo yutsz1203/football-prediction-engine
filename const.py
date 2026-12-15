@@ -45,6 +45,14 @@ fotmob_league_ids = {
     "ITA-Serie A": 55,
 }
 
+espn_league_slugs = {
+    "ENG-Premier League": "eng.1",
+    "ESP-La Liga": "esp.1",
+    "FRA-Ligue 1": "fra.1",
+    "GER-Bundesliga": "ger.1",
+    "ITA-Serie A": "ita.1",
+}
+
 # update yearly: maps ESPN / football-data.co.uk / FotMob team names to the names in teams/data/teams.json
 team_name_map = {
     # ESPN
@@ -54,13 +62,21 @@ team_name_map = {
     "Málaga": "Málaga CF",
     "Racing Santander": "Real Racing Club",
     "AJ Auxerre": "Auxerre",
+    "AS Monaco": "Monaco",
     "Le Havre AC": "Le Havre",
+    "Stade Rennais": "Rennes",
+    "1. FC Union Berlin": "Union Berlin",
     "Bayer Leverkusen": "Leverkusen",
     "Borussia Mönchengladbach": "M'gladbach",
+    "FC Augsburg": "Augsburg",
     "FC Cologne": "FC Koln",
     "Hamburg SV": "Hamburg",
+    "SC Freiburg": "Freiburg",
     "SV Elversberg": "SV 07 Elversberg",
     "Schalke 04": "FC Schalke 04",
+    "TSG Hoffenheim": "Hoffenheim",
+    "AC Milan": "Milan",
+    "AS Roma": "Roma",
     "Internazionale": "Inter",
     # football-data.co.uk
     "Coventry": "Coventry City",

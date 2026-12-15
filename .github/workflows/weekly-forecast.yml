@@ -1,0 +1,77 @@
+name: Weekly Forecast Sync
+
+on:
+  schedule:
+    # Twice daily at 12:00 PM and 6:00 PM HKT (04:00 and 10:00 UTC).
+    # The readiness gate scans live ESPN kickoffs (handling fixture rearrangements)
+    # and football-data.co.uk scores, running main.py only when a round is complete.
+    - cron: "0 4,10 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Bypass the round-readiness gate and force-run main.py"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-forecast-sync
+  cancel-in-progress: false
+
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Sync dependencies
+        run: uv sync
+
+      - name: Check Top 5 league round readiness
+        id: gate
+        run: |
+          if [ "${{ inputs.force }}" = "true" ]; then
+            echo "Force flag set; skipping readiness gate."
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          set +e
+          uv run python scripts/check_round_ready.py
+          code=$?
+          set -e
+
+          if [ "$code" -eq 0 ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          elif [ "$code" -eq 2 ]; then
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+          else
+            exit "$code"
+          fi
+
+      - name: Run prediction pipeline
+        if: steps.gate.outputs.ready == 'true'
+        env:
+          MPLBACKEND: Agg
+        run: uv run main.py
+
+      - name: Commit and push updated forecasts
+        if: steps.gate.outputs.ready == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add prediction/ teams/results/ teams/projection/
+          if git diff --cached --quiet; then
+            echo "No output changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: automated forecast update ($(date -u +%Y-%m-%d))"
+          git push

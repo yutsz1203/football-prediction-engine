@@ -1,6 +1,6 @@
 import ast
+from concurrent.futures import ThreadPoolExecutor
 import json
-import re
 from datetime import date
 from functools import cache
 
@@ -12,7 +12,7 @@ from scipy.stats import sem, t
 
 from const import (
     TEAMS_DATA_DIR,
-    fotmob_league_ids,
+    espn_league_slugs,
     leagues,
     official_base_url,
     season,
@@ -127,44 +127,51 @@ def check_team_names(df: pd.DataFrame, source: str):
         )
 
 
-def read_fotmob_schedule(league: str) -> pd.DataFrame:
-    """Season fixtures of a league with kick-off time (UTC) and round number from FotMob.
+def read_espn_schedule(league: str) -> pd.DataFrame:
+    """Season fixtures of a league with kick-off time (UTC) from ESPN's public scoreboard API."""
+    slug = espn_league_slugs[league]
+    base_url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/scoreboard"
+    session = requests.Session()
+    session.headers.update({"User-Agent": "Mozilla/5.0"})
 
-    FotMob's /api/data/leagues now returns 401 without a signed x-mas header, so we
-    read the same data from the league page's embedded Next.js __NEXT_DATA__ JSON.
-    """
-    response = requests.get(
-        f"https://www.fotmob.com/leagues/{fotmob_league_ids[league]}/fixtures",
-        params={"season": f"{season}/{season + 1}"},
-        headers={"User-Agent": "Mozilla/5.0"},
-        timeout=30,
-    )
-    response.raise_for_status()
-    next_data = re.search(
-        r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', response.text, re.S
-    )
-    if next_data is None:
-        raise RuntimeError(f"No __NEXT_DATA__ in FotMob page for {league}")
-    page_props = json.loads(next_data.group(1))["props"]["pageProps"]
-    matches = page_props["fixtures"]["allMatches"]
+    init_resp = session.get(base_url, params={"dates": f"{season}0701"}, timeout=30)
+    init_resp.raise_for_status()
+    calendar = init_resp.json()["leagues"][0]["calendar"]
+    match_dates = sorted({d[:10].replace("-", "") for d in calendar})
 
-    schedule_df = pd.DataFrame(
-        {
-            "league": league,
-            "date": pd.to_datetime(
-                [match["status"]["utcTime"] for match in matches],
-                utc=True,
-                format="ISO8601",
-            ),
-            "home_team": [match["home"]["name"] for match in matches],
-            "away_team": [match["away"]["name"] for match in matches],
-            "round": [int(match["round"]) for match in matches],
-        }
-    )
+    def _fetch_day(dt: str) -> list[dict]:
+        resp = session.get(base_url, params={"dates": dt}, timeout=30)
+        resp.raise_for_status()
+        return resp.json().get("events", [])
+
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        batches = list(pool.map(_fetch_day, match_dates))
+
+    seen: dict[str, dict] = {}
+    for batch in batches:
+        for event in batch:
+            seen[event["id"]] = event
+
+    rows = []
+    for event in seen.values():
+        competitors = event["competitions"][0]["competitors"]
+        home = next(c["team"]["name"] for c in competitors if c.get("homeAway") == "home")
+        away = next(c["team"]["name"] for c in competitors if c.get("homeAway") == "away")
+        rows.append(
+            {
+                "league": league,
+                "date": event["date"],
+                "home_team": home,
+                "away_team": away,
+            }
+        )
+
+    schedule_df = pd.DataFrame(rows)
+    schedule_df["date"] = pd.to_datetime(schedule_df["date"], utc=True, format="ISO8601")
     schedule_df[["home_team", "away_team"]] = schedule_df[
         ["home_team", "away_team"]
     ].replace(team_name_map)
-    check_team_names(schedule_df, "FotMob")
+    check_team_names(schedule_df, "ESPN")
     return schedule_df
 
 
@@ -189,11 +196,11 @@ def read_weeks() -> dict[tuple[str, str, str], int]:
 def _load_schedule() -> pd.DataFrame:
     """
     Season schedule in the same shape as sd.Sofascore.read_schedule():
-    fixtures and dates from FotMob, scores from football-data.co.uk (MatchHistory),
+    fixtures and dates from ESPN, scores from football-data.co.uk (MatchHistory),
     gameweeks from the fixtures csv files.
     """
     schedule_df = pd.concat(
-        [read_fotmob_schedule(league) for league in leagues], ignore_index=True
+        [read_espn_schedule(league) for league in leagues], ignore_index=True
     )
     schedule_df["season"] = f"{season % 100:02d}{(season + 1) % 100:02d}"
 
@@ -213,7 +220,7 @@ def _load_schedule() -> pd.DataFrame:
     matched = (schedule_df["_merge"] == "both").sum()
     if matched != len(results_df):
         raise ValueError(
-            f"Only {matched} of {len(results_df)} football-data.co.uk results matched a FotMob fixture."
+            f"Only {matched} of {len(results_df)} football-data.co.uk results matched an ESPN fixture."
         )
 
     weeks = read_weeks()

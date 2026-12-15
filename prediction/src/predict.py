@@ -13,7 +13,7 @@ from scipy.stats import poisson
 from sklearn.calibration import calibration_curve
 
 from const import TEAMS_DATA_DIR, TEAMS_PROJECTION_DIR, leagues, teams
-from utils import ci, get_gameweek, read_schedule
+from utils import get_gameweek, read_schedule
 
 
 def create_model_data(df):
@@ -709,7 +709,9 @@ def plot_calibration():
         print(f"  {edge_low:.2f} - {edge_high:.2f}        | {count:>6} |")
     plt.legend()
     plt.savefig("prediction/output/calibration_curves.png")
-    plt.show()
+    if plt.get_backend().lower() != "agg":
+        plt.show()
+    plt.close()
 
 
 def calc_brier():
