@@ -50,7 +50,7 @@ def _build_success_message(run_url: str) -> str:
                     break
 
     lines = [
-        f"⚽ Football Forecast Sync — {gw_span} pushed",
+        f"⚽ football-prediction-engine updated ({gw_span})",
         epl_line,
         brier_line,
         f"Run: {run_url}" if run_url else "",
@@ -60,7 +60,7 @@ def _build_success_message(run_url: str) -> str:
 
 def _build_failure_message(run_url: str) -> str:
     lines = [
-        "🚨 Football Forecast Sync FAILED",
+        "🚨 football-prediction-engine sync FAILED",
         "Check the workflow logs for details.",
         f"Run: {run_url}" if run_url else "",
     ]
