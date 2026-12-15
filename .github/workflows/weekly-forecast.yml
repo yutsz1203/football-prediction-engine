@@ -64,6 +64,7 @@ jobs:
         run: uv run main.py
 
       - name: Commit and push updated forecasts
+        id: push
         if: steps.gate.outputs.ready == 'true'
         run: |
           git config user.name "github-actions[bot]"
@@ -71,7 +72,25 @@ jobs:
           git add prediction/ teams/results/ teams/projection/
           if git diff --cached --quiet; then
             echo "No output changes to commit."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git commit -m "chore: automated forecast update ($(date -u +%Y-%m-%d))"
           git push
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Notify Telegram on new forecast push
+        if: steps.push.outputs.pushed == 'true'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GITHUB_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: uv run python scripts/notify_telegram.py success
+
+      - name: Notify Telegram on failure
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GITHUB_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: uv run python scripts/notify_telegram.py failure
